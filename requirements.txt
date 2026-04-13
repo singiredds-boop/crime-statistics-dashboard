@@ -1,0 +1,8 @@
+folium
+geopandas
+plotly
+pandas
+jupyter
+matplotlib
+numpy
+pandas
